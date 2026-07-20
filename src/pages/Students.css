@@ -1,0 +1,219 @@
+.students-page {
+  animation: fadeIn 0.3s ease;
+}
+
+.student-id {
+  background: var(--bg);
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-family: 'SF Mono', 'Fira Code', monospace;
+}
+
+.address-cell {
+  max-width: 140px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ======== Excel 导入弹窗 ======== */
+
+.modal-wide {
+  max-width: 720px;
+}
+
+.import-upload-zone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 32px 20px;
+  border: 2px dashed var(--border);
+  border-radius: var(--radius);
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+.import-hint {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.import-desc {
+  font-size: 13px;
+  line-height: 1.6;
+  max-width: 400px;
+}
+
+.import-btn-label {
+  cursor: pointer;
+}
+
+.import-file-name {
+  font-size: 13px;
+  color: var(--primary);
+  font-weight: 500;
+}
+
+.import-summary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.import-file-tag {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.import-preview-table {
+  max-height: 320px;
+  overflow: auto;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.import-preview-table table {
+  font-size: 13px;
+}
+
+.import-preview-table th,
+.import-preview-table td {
+  padding: 8px 12px;
+  white-space: nowrap;
+}
+
+.row-num {
+  color: var(--text-secondary);
+  font-size: 12px;
+}
+
+.import-more {
+  text-align: center;
+  padding: 10px;
+  color: var(--text-secondary);
+  font-size: 13px;
+  background: #f8fafc;
+  border-top: 1px solid var(--border);
+}
+
+.import-errors {
+  margin-top: 14px;
+  padding: 12px 16px;
+  background: #fef3c7;
+  border: 1px solid #fcd34d;
+  border-radius: 8px;
+  font-size: 13px;
+  color: #92400e;
+  line-height: 1.8;
+}
+
+.import-errors strong {
+  display: block;
+  margin-bottom: 4px;
+}
+
+/* ======== 拖拽排序 ======== */
+
+.drag-col {
+  width: 36px;
+  padding: 0 4px !important;
+  text-align: center;
+}
+
+.drag-handle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: grab;
+  color: var(--text-secondary);
+  padding: 4px;
+  border-radius: 4px;
+  transition: color 0.15s, background 0.15s;
+}
+
+.drag-handle:hover {
+  color: var(--primary);
+  background: var(--bg);
+}
+
+.drag-handle:active {
+  cursor: grabbing;
+}
+
+tr.dragging {
+  opacity: 0.4;
+  background: var(--bg);
+}
+
+tr.drag-over {
+  border-top: 2px solid var(--primary);
+  background: rgba(79, 70, 229, 0.04);
+}
+
+.btn-active {
+  background: var(--primary) !important;
+  color: #fff !important;
+  border-color: var(--primary) !important;
+}
+
+/* ======== 详情弹窗 ======== */
+
+.modal-detail {
+  max-width: 560px;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.detail-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.detail-full {
+  grid-column: 1 / -1;
+}
+
+.detail-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.detail-value {
+  font-size: 15px;
+  color: var(--text);
+  word-break: break-all;
+}
+
+.detail-value.highlight {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--primary);
+  background: rgba(79, 70, 229, 0.06);
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+.id-card-value {
+  font-family: 'SF Mono', 'Fira Code', monospace;
+  letter-spacing: 1px;
+}
+
+.id-card-hint {
+  display: block;
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--text-secondary);
+  margin-top: 2px;
+}
